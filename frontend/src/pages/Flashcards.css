@@ -1,6 +1,3 @@
-
-/* Main Page */
-
 .pdf-upload-page {
   min-height: 100vh;
   padding: 75px 7%;
@@ -10,8 +7,6 @@
     radial-gradient(circle at 90% 90%, rgba(244, 185, 216, 0.28), transparent 35%),
     linear-gradient(135deg, #faf6ff, #fff6fc);
 }
-
-/* Main Container */
 
 .upload-container {
   max-width: 950px;
@@ -44,8 +39,6 @@
   margin-bottom: 35px;
 }
 
-/* Upload Box */
-
 .upload-box {
   padding: 40px 25px;
   text-align: center;
@@ -65,7 +58,7 @@
   border-color: #ad82d2;
 }
 
-/* File Input */
+
 
 .upload-box input[type="file"] {
   max-width: 100%;
@@ -99,7 +92,7 @@
   overflow-wrap: anywhere;
 }
 
-/* Upload Button */
+
 
 .upload-box button {
   padding: 13px 28px;
@@ -128,7 +121,7 @@
   cursor: not-allowed;
 }
 
-/* Error Message */
+
 
 .error-message {
   margin-top: 20px;
@@ -142,7 +135,7 @@
   font-size: 14px;
 }
 
-/* Upload Result */
+
 
 .upload-result {
   margin-top: 35px;
@@ -178,7 +171,7 @@
   margin-bottom: 18px;
 }
 
-/* Individual Chunks */
+
 
 .upload-chunk {
   margin-top: 22px;
@@ -225,7 +218,7 @@
   border-radius: 10px;
 }
 
-/* Scrollbar */
+
 
 .upload-chunk pre::-webkit-scrollbar {
   width: 7px;
@@ -241,7 +234,7 @@
   border-radius: 10px;
 }
 
-/* Responsive Design */
+
 
 @media (max-width: 768px) {
   .pdf-upload-page {
@@ -279,4 +272,3 @@
     font-size: 12px;
   }
 }
-
